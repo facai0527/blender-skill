@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 建模 · Semichenko 原文流程"
+  short_description: "按参考拆件、用数值验收道具，或从基础网格完成角色清理与绑定"
+  default_prompt: "请用 $blender-project-flow 先按原文判断这件作品适合代码建模还是基础网格路线，列出第一步需要的参考和验收依据。"

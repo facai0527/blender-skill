@@ -1,0 +1,22 @@
+{
+  "example_only": true,
+  "description": "虚构的局部定位示例，只有一条大腿的两个关节点，不是可直接绑定的骨架。坐标按同一静止姿态、同一模型空间给出。",
+  "unit": "m",
+  "up": "+Z",
+  "forward": "-Y",
+  "side_convention": "角色自身左侧为本示例的 +X",
+  "joints": [
+    {
+      "id": "hip.L",
+      "parent": null,
+      "xyz": [0.10, 0.00, 0.88],
+      "source": "虚构示例，实际取自网格正视 X/Z、侧视 Y/Z"
+    },
+    {
+      "id": "knee.L",
+      "parent": "hip.L",
+      "xyz": [0.10, -0.02, 0.47],
+      "source": "虚构示例，实际需要核对膝盖弯曲方向"
+    }
+  ]
+}
