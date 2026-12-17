@@ -1,4 +1,6 @@
 interface:
-  display_name: "Blender 建模 · Semichenko 原文流程"
-  short_description: "按参考拆件、用数值验收道具，或从基础网格完成角色清理与绑定"
-  default_prompt: "请用 $blender-project-flow 先按原文判断这件作品适合代码建模还是基础网格路线，列出第一步需要的参考和验收依据。"
+  display_name: "Blender 建模 · 从参考图到可编辑工程"
+  short_description: "自动检查 Blender、按参考图规划步骤、逐步确认执行并接续项目进度"
+  default_prompt: "请用 $blender-project-flow 按引导模式检查 Blender 连接，分析我提供的参考图或已有工程，给出下一张任务卡，等待我确认执行。"
+policy:
+  allow_implicit_invocation: true

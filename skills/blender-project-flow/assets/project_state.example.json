@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "",
+  "mode": "guided",
+  "status": "planning",
+  "stage": "",
+  "references": [],
+  "preflight": {
+    "cli": "not_tested",
+    "mcp": "not_tested",
+    "selected": null
+  },
+  "confirmed": null,
+  "candidate": null,
+  "pending_card": null,
+  "running_card": null,
+  "managed_until": null,
+  "fixes_used": 0,
+  "checks": [],
+  "blocker": null,
+  "next_decision": "",
+  "final_render_authorization": null
+}
