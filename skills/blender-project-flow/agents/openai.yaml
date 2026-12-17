@@ -1,6 +1,6 @@
 interface:
   display_name: "Blender 建模 · 从参考图到可编辑工程"
-  short_description: "先看完整灰模，内部拆件制作，按视觉阶段确认并接续建模进度"
-  default_prompt: "请用 $blender-project-flow 检查连接、分析参考或恢复项目。按完整视觉阶段给下一张任务卡，零件在内部处理，等我确认执行。"
+  short_description: "从完整灰模到整幅画面精修，按同机位可见改善验收并接续项目"
+  default_prompt: "请用 $blender-project-flow 分析参考或恢复项目，按整幅画面规划下一阶段。精修时先指出最影响观感的差异，各模块在一张卡内完成，等我确认执行。"
 policy:
   allow_implicit_invocation: true
